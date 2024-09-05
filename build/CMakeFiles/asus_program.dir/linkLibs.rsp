@@ -1,0 +1,1 @@
+ C:/src/QT/5.12.12/mingw73_64/lib/libQt5Widgets.a D:/ASUS_program_code/asus_code_backup/motor_control/dlls/IMC3Driver.lib C:/src/QT/5.12.12/mingw73_64/lib/libQt5Gui.a C:/src/QT/5.12.12/mingw73_64/lib/libQt5Core.a C:/src/QT/5.12.12/mingw73_64/lib/libqtmain.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

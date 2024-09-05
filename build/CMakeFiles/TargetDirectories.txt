@@ -1,0 +1,8 @@
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/asus_program.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/edit_cache.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/rebuild_cache.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/list_install_components.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/install.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/install/local.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/install/strip.dir
+D:/ASUS_program_code/asus_code_backup/motor_control/build/CMakeFiles/asus_program_autogen.dir
