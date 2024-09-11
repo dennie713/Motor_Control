@@ -9,7 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/ASUS_program_code/asus_code_backup/motor_control/build/asus_program_autogen/mocs_compilation.cpp" "CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.obj.d"
-  "D:/ASUS_program_code/asus_code_backup/motor_control/src/mainwindow.cpp" "CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj" "gcc" "CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj.d"
+  "D:/ASUS_program_code/asus_code_backup/motor_control/src/main.cpp" "CMakeFiles/asus_program.dir/src/main.cpp.obj" "gcc" "CMakeFiles/asus_program.dir/src/main.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

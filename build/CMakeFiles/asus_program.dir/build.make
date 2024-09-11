@@ -83,31 +83,31 @@ CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.s: cmake_f
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.s"
 	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\ASUS_program_code\asus_code_backup\motor_control\build\asus_program_autogen\mocs_compilation.cpp -o CMakeFiles\asus_program.dir\asus_program_autogen\mocs_compilation.cpp.s
 
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj: CMakeFiles/asus_program.dir/flags.make
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj: CMakeFiles/asus_program.dir/includes_CXX.rsp
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj: D:/ASUS_program_code/asus_code_backup/motor_control/src/mainwindow.cpp
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj: CMakeFiles/asus_program.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\ASUS_program_code\asus_code_backup\motor_control\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj"
-	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj -MF CMakeFiles\asus_program.dir\src\mainwindow.cpp.obj.d -o CMakeFiles\asus_program.dir\src\mainwindow.cpp.obj -c D:\ASUS_program_code\asus_code_backup\motor_control\src\mainwindow.cpp
+CMakeFiles/asus_program.dir/src/main.cpp.obj: CMakeFiles/asus_program.dir/flags.make
+CMakeFiles/asus_program.dir/src/main.cpp.obj: CMakeFiles/asus_program.dir/includes_CXX.rsp
+CMakeFiles/asus_program.dir/src/main.cpp.obj: D:/ASUS_program_code/asus_code_backup/motor_control/src/main.cpp
+CMakeFiles/asus_program.dir/src/main.cpp.obj: CMakeFiles/asus_program.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\ASUS_program_code\asus_code_backup\motor_control\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/asus_program.dir/src/main.cpp.obj"
+	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/asus_program.dir/src/main.cpp.obj -MF CMakeFiles\asus_program.dir\src\main.cpp.obj.d -o CMakeFiles\asus_program.dir\src\main.cpp.obj -c D:\ASUS_program_code\asus_code_backup\motor_control\src\main.cpp
 
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/asus_program.dir/src/mainwindow.cpp.i"
-	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\ASUS_program_code\asus_code_backup\motor_control\src\mainwindow.cpp > CMakeFiles\asus_program.dir\src\mainwindow.cpp.i
+CMakeFiles/asus_program.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/asus_program.dir/src/main.cpp.i"
+	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\ASUS_program_code\asus_code_backup\motor_control\src\main.cpp > CMakeFiles\asus_program.dir\src\main.cpp.i
 
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/asus_program.dir/src/mainwindow.cpp.s"
-	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\ASUS_program_code\asus_code_backup\motor_control\src\mainwindow.cpp -o CMakeFiles\asus_program.dir\src\mainwindow.cpp.s
+CMakeFiles/asus_program.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/asus_program.dir/src/main.cpp.s"
+	C:\src\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\ASUS_program_code\asus_code_backup\motor_control\src\main.cpp -o CMakeFiles\asus_program.dir\src\main.cpp.s
 
 # Object files for target asus_program
 asus_program_OBJECTS = \
 "CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.obj" \
-"CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj"
+"CMakeFiles/asus_program.dir/src/main.cpp.obj"
 
 # External object files for target asus_program
 asus_program_EXTERNAL_OBJECTS =
 
 asus_program.exe: CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.obj
-asus_program.exe: CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj
+asus_program.exe: CMakeFiles/asus_program.dir/src/main.cpp.obj
 asus_program.exe: CMakeFiles/asus_program.dir/build.make
 asus_program.exe: C:/src/QT/5.12.12/mingw73_64/lib/libQt5Widgets.a
 asus_program.exe: D:/ASUS_program_code/asus_code_backup/motor_control/dlls/IMC3Driver.lib

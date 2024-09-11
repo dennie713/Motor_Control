@@ -210,29 +210,29 @@ asus_program_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.s
 .PHONY : asus_program_autogen/mocs_compilation.cpp.s
 
-src/mainwindow.obj: src/mainwindow.cpp.obj
-.PHONY : src/mainwindow.obj
+src/main.obj: src/main.cpp.obj
+.PHONY : src/main.obj
 
 # target to build an object file
-src/mainwindow.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj
-.PHONY : src/mainwindow.cpp.obj
+src/main.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/src/main.cpp.obj
+.PHONY : src/main.cpp.obj
 
-src/mainwindow.i: src/mainwindow.cpp.i
-.PHONY : src/mainwindow.i
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
 
 # target to preprocess a source file
-src/mainwindow.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/src/mainwindow.cpp.i
-.PHONY : src/mainwindow.cpp.i
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
 
-src/mainwindow.s: src/mainwindow.cpp.s
-.PHONY : src/mainwindow.s
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
 
 # target to generate assembly for a file
-src/mainwindow.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/src/mainwindow.cpp.s
-.PHONY : src/mainwindow.cpp.s
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\asus_program.dir\build.make CMakeFiles/asus_program.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
 # Help Target
 help:
@@ -251,9 +251,9 @@ help:
 	@echo ... asus_program_autogen/mocs_compilation.obj
 	@echo ... asus_program_autogen/mocs_compilation.i
 	@echo ... asus_program_autogen/mocs_compilation.s
-	@echo ... src/mainwindow.obj
-	@echo ... src/mainwindow.i
-	@echo ... src/mainwindow.s
+	@echo ... src/main.obj
+	@echo ... src/main.i
+	@echo ... src/main.s
 .PHONY : help
 
 

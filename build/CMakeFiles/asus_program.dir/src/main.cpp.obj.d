@@ -1,5 +1,5 @@
-CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj: \
- D:\ASUS_program_code\asus_code_backup\motor_control\src\mainwindow.cpp \
+CMakeFiles/asus_program.dir/src/main.cpp.obj: \
+ D:\ASUS_program_code\asus_code_backup\motor_control\src\main.cpp \
  D:/ASUS_program_code/asus_code_backup/motor_control/include/mainwindow.hpp \
  C:/src/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/thread \
  C:/src/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/chrono \

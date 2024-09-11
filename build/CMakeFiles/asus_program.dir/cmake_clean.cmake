@@ -1,8 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.obj"
   "CMakeFiles/asus_program.dir/asus_program_autogen/mocs_compilation.cpp.obj.d"
-  "CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj"
-  "CMakeFiles/asus_program.dir/src/mainwindow.cpp.obj.d"
+  "CMakeFiles/asus_program.dir/src/main.cpp.obj"
+  "CMakeFiles/asus_program.dir/src/main.cpp.obj.d"
   "CMakeFiles/asus_program_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/asus_program_autogen.dir/ParseCache.txt"
   "asus_program_autogen"

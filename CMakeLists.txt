@@ -23,11 +23,9 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
 
 set(PROJECT_SOURCES
         
-    src/mainwindow.cpp
+    src/main.cpp
     include/mainwindow.hpp
-    src/mainwindow.ui
-    # src/qt_main.cpp
-    # src/main.cpp
+    # src/main_2.cpp
     include/IMCDefine.h
     include/IMCDriver.h
     include/Motion_Setting.h

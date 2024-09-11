@@ -1,6 +1,5 @@
 file(REMOVE_RECURSE
   "CMakeFiles/asus_program_autogen"
-  "asus_program_autogen/include/src/ui_mainwindow.h"
   "asus_program_autogen/mocs_compilation.cpp"
 )
 
